@@ -1,6 +1,32 @@
 // Unified publications data for homepage, publications page, and CV.
 const publications = [
   {
+    title: "T-linear specific heat in pressurized and magnetized Shastry-Sutherland Mott insulator \\\(\\mathrm{SrCu}_2\(\\mathrm{BO}_3\)_2\\\)",
+    authors: "Jing Guo, Pengyu Wang, Cheng Huang, <b>Chengkang Zhou</b>, Wenshan Hong, Menghan Song, Xintian Chen, Ting-Tung Wang, Shu Cai, Jinyu Zhao, Jinyu Han, Yazhou Zhou, Qi Wu, Shiliang Li, Zi Yang Meng, Liling Sun",
+    venue: '<a href="https://doi.org/10.1038/s41467-026-74589-6" target="_blank" rel="noopener">Sci. Bull. (2026) (Short communication)</a>',
+    links: [
+      { text: "Paper", url: "paper/1-s2.0-S2095927326011576-main.pdf" }
+    ],
+    abstract: 'The pressurized Shastry-Sutherland Mott insulator \\\(\\mathrm{SrCu}_2\(\\mathrm{BO}_3\)_2\\\) has been found to host a plaquette-singlet phase and an antiferromagnetic phase that break different symmetries. Recent experiment showed that their transition is of a first order nature, which seems against the pursuit of exotic and deconfined degrees of freedom in this famous frustrated quantum magnet. We found a new direction in this study. By applying a magnetic field to the material, we discover that \\\(\\mathrm{SrCu}_2\(\\mathrm{BO}_3\)_2\\\) exhibits a universal and metallic T-linear specific heat behavior in a large magnetitic field range close to the pressure of zero-field first order transition between plaquette-singlet and antiferromagnetic phases. Such an unexpected gapless response from an electronically gapped Mott insulator could be attributed to magnetized Dirac spinons liberated by the combined effect of magnetic field and pressure, consistently seen from our quantum many-body thermal tensor network computation of the Shastry-Sutherland model under magnetic field. Such a robust and universal T-linear specific heat phase points out the richness of the phase diagram of the material expanded by the axes of pressure and magnetic field and is calling for new theoretical frameworks to its full explanation. ',
+    // citation: 'Accepted by Nature Communications.',
+    isNew: true,
+    isPreprint: false,
+    isSelected: false
+  },
+  {
+    title: "Unraveling the Kagome Antiferromagnetic $3J$ Model and Its Materials: An Integrated Approach",
+    authors: "Xin Lu, Andreas Raikos, Menghan Song, Zezong Li, Lankun Han, Shiliang Li, Sylvain Capponi, Zi Yang Meng, <b>Chengkang Zhou</b>",
+    venue: '<a href="https://arxiv.org/abs/2609.11745" target="_blank" rel="noopener">arXiv:2609.11745 (2026)</a>',
+    links: [
+      { text: "Preprint", url: "paper/2609.11745v1.pdf" }
+    ],
+    abstract: 'We investigate the ground-state and finite-temperature properties of the kagome antiferromagnetic Heisenberg model with three inequivalent couplings, dubbed the $3J$ model, which is designed for the candidate Dirac quantum spin liquid (QSL) material YCu$_3$(OH)$_6$Br$_2$[Br$_{1-x}$(OH)$_x$] (see, e.g., Zeng et al., 2024). Employing large-scale density-matrix renormalization group (DMRG) supplemented by neural quantum states (NQS) simulations, we identify an intermediate QSL phase between two magnetically ordered phases.We also find that this QSL is separated from the kagome spin liquid ground state at the isotropic limit. To establish a direct comparison with experiments, we compute the specific heat of the model by means of advanced exponential (XTRG) and tangent-space (tanTRG) thermal tensor-network methods. In the magnetically ordered phase, the specific heat over temperature exhibits a shoulder at a temperature that is a fraction of the coupling strength $J_{hex}$, which disappears in the QSL phase. These universal behaviors are consistent with the experimentally observed specific heat in $3J$ materials for both ordered and QSL candidate samples. Our work thus connects microscopic models with experimentally measurable signatures, exemplifying an integrated approach (see Meng et al., 2026) to understanding QSL phenomena in frustrated quantum magnets, with $3J$ materials serving as a representative case and providing a foundation for future studies.',
+    // citation: 'Accepted by Nature Communications.',
+    isNew: true,
+    isPreprint: true,
+    isSelected: true
+  },
+  {
     title: "Quantum Fisher Information as a Thermal Probe in Frustrated Magnets through Insights from Quantum Spin Ice",
     authors: "<b>Chengkang Zhou</b>, Zhengbang Zhou, Felix Desrochers, Yong Baek Kim, Zi Yang Meng",
     venue: '<a href="https://doi.org/10.1038/s41467-026-74589-6" target="_blank" rel="noopener">Nat Commun 17, 7975 (2026)</a>',
@@ -10,8 +36,22 @@ const publications = [
     abstract: 'Quantum Fisher information (QFI) is a measure of multipartite entanglement accessible via inelastic neutron scattering. Here we demonstrate that QFI reveals thermal and dynamical properties of quantum spin ice (QSI), a three-dimensional quantum spin liquid with fractionalized excitations. By developing a multi-directed loop update quantum Monte Carlo algorithm, along with exact diagonalization and gauge mean-field theory, we compute the QFI for the pyrochlore lattice. The temperature and momentum dependence of QFI maps the phase diagram, distinguishing the ferromagnetic ordered phase, its critical region, the zero-flux QSI, and the \\(\\pi\\)-flux QSI. QFI also captures two crossover scales: from trivial paramagnet to classical spin ice, then to QSI. We discuss the \\(\\pi\\)-flux QSI in light of experiments on cerium-based pyrochlores. Our results suggest that QFI not only detects entanglement but also serves as a sensitive thermal and dynamical probe for frustrated quantum magnets.',
     // citation: 'Accepted by Nature Communications.',
     isNew: true,
-    isPreprint: true,
+    isPreprint: false,
     isSelected: true
+  },
+  ,
+  {
+    title: "Spectroscopic evidences for the spontaneous symmetry breaking at the SO(5) deconfined critical point of J-Q3 model",
+    authors: "Shutao Liu, Yan Liu, <b>Chengkang Zhou</b>, Zhe Wang, Jie Lou, Changle Liu, Zheng Yan, Yan Chen",
+    venue: '<a href="https://journals.aps.org/prb/abstract/10.1103/l3w3-pq1p" target="_blank" rel="noopener">Phys. Rev. B 114, 245109 (2026)</a>',
+    links: [
+      { text: "Paper", url: "paper/Phys. Rev. B 114, 245109 (2026).pdf" }
+    ],
+    abstract: 'Recent numerical and theoretical studies on the two-dimensional J-Q3 model suggest that the deconfined quantum critical point is actually a \\(\\mathrm{SO}(5)\\)-symmetry-enhanced first-order phase transition that is spontaneously broken to \\(\\mathrm{O}(4)\\). However, this conclusion has mainly relied on finite-size scaling of the entanglement entropy, lacking direct evidence from physical observables. Here, we investigate the dynamical spectra of spin and bond operators at the deconfined critical point of the J-Q3 model using large-scale quantum Monte Carlo simulations, and contrast them with the well-established \\(\\mathrm{O}(3)\\) Wilson-Fisher criticality in the J1-J2 Heisenberg model. Although both models exhibit two gapless magnon modes in the Neel phase, their critical behaviors diverge strikingly. At the J1-J2 critical point, the Higgs mode becomes gapless, yielding three gapless modes that reflect the full restoration of \\(\\mathrm{O}(3)\\) symmetry. In the J-Q3 model, we instead observe four gapless transverse modes at either side of the transition. This spectral feature, together with the entanglement entropy results, provides direct evidence for the weakly first-order scenario that the deconfined quantum critical point exhibits an emergent \\(\\mathrm{SO}(5)\\) symmetry that spontaneously breaks to \\(\\mathrm{O}(4)\\).',
+    // citation: '',
+    isNew: true,
+    isPreprint: false,
+    isSelected: false
   },
   {
     title: "Spin excitations arising from anisotropic Dirac spinons in \\\(\\mathrm{YCu}_3(\\mathrm{OD})_6\\mathrm{Br}_2[\\mathrm{Br}_{0.33}(\\mathrm{OD})_{0.67}]\\\)",
@@ -144,19 +184,6 @@ const publications = [
     isNew: true,
     isPreprint: true,
     isSelected: true
-  },
-  {
-    title: "Spectroscopic evidences for the spontaneous symmetry breaking at the SO(5) deconfined critical point of J-Q3 model",
-    authors: "Shutao Liu, Yan Liu, <b>Chengkang Zhou</b>, Zhe Wang, Jie Lou, Changle Liu, Zheng Yan, Yan Chen",
-    venue: '<a href="https://arxiv.org/abs/2512.11329" target="_blank" rel="noopener">arXiv:2512.11329 (2025)</a>',
-    links: [
-      { text: "Preprint", url: "paper/2512.11329v1.pdf" }
-    ],
-    abstract: 'Recent numerical and theoretical studies on the two-dimensional J-Q3 model suggest that the deconfined quantum critical point is actually a \\(\\mathrm{SO}(5)\\)-symmetry-enhanced first-order phase transition that is spontaneously broken to \\(\\mathrm{O}(4)\\). However, this conclusion has mainly relied on finite-size scaling of the entanglement entropy, lacking direct evidence from physical observables. Here, we investigate the dynamical spectra of spin and bond operators at the deconfined critical point of the J-Q3 model using large-scale quantum Monte Carlo simulations, and contrast them with the well-established \\(\\mathrm{O}(3)\\) Wilson-Fisher criticality in the J1-J2 Heisenberg model. Although both models exhibit two gapless magnon modes in the Neel phase, their critical behaviors diverge strikingly. At the J1-J2 critical point, the Higgs mode becomes gapless, yielding three gapless modes that reflect the full restoration of \\(\\mathrm{O}(3)\\) symmetry. In the J-Q3 model, we instead observe four gapless transverse modes at either side of the transition. This spectral feature, together with the entanglement entropy results, provides direct evidence for the weakly first-order scenario that the deconfined quantum critical point exhibits an emergent \\(\\mathrm{SO}(5)\\) symmetry that spontaneously breaks to \\(\\mathrm{O}(4)\\).',
-    // citation: '',
-    isNew: false,
-    isPreprint: true,
-    isSelected: false
   }
 ];
 

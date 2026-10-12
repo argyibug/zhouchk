@@ -39,6 +39,20 @@ const publications = [
     isPreprint: false,
     isSelected: true
   },
+  ,
+  {
+    title: "Spectroscopic evidences for the spontaneous symmetry breaking at the SO(5) deconfined critical point of J-Q3 model",
+    authors: "Shutao Liu, Yan Liu, <b>Chengkang Zhou</b>, Zhe Wang, Jie Lou, Changle Liu, Zheng Yan, Yan Chen",
+    venue: '<a href="https://journals.aps.org/prb/abstract/10.1103/l3w3-pq1p" target="_blank" rel="noopener">Phys. Rev. B 114, 245109 (2026)</a>',
+    links: [
+      { text: "Paper", url: "paper/Phys. Rev. B 114, 245109 (2026).pdf" }
+    ],
+    abstract: 'Recent numerical and theoretical studies on the two-dimensional J-Q3 model suggest that the deconfined quantum critical point is actually a \\(\\mathrm{SO}(5)\\)-symmetry-enhanced first-order phase transition that is spontaneously broken to \\(\\mathrm{O}(4)\\). However, this conclusion has mainly relied on finite-size scaling of the entanglement entropy, lacking direct evidence from physical observables. Here, we investigate the dynamical spectra of spin and bond operators at the deconfined critical point of the J-Q3 model using large-scale quantum Monte Carlo simulations, and contrast them with the well-established \\(\\mathrm{O}(3)\\) Wilson-Fisher criticality in the J1-J2 Heisenberg model. Although both models exhibit two gapless magnon modes in the Neel phase, their critical behaviors diverge strikingly. At the J1-J2 critical point, the Higgs mode becomes gapless, yielding three gapless modes that reflect the full restoration of \\(\\mathrm{O}(3)\\) symmetry. In the J-Q3 model, we instead observe four gapless transverse modes at either side of the transition. This spectral feature, together with the entanglement entropy results, provides direct evidence for the weakly first-order scenario that the deconfined quantum critical point exhibits an emergent \\(\\mathrm{SO}(5)\\) symmetry that spontaneously breaks to \\(\\mathrm{O}(4)\\).',
+    // citation: '',
+    isNew: true,
+    isPreprint: false,
+    isSelected: false
+  },
   {
     title: "Spin excitations arising from anisotropic Dirac spinons in \\\(\\mathrm{YCu}_3(\\mathrm{OD})_6\\mathrm{Br}_2[\\mathrm{Br}_{0.33}(\\mathrm{OD})_{0.67}]\\\)",
     authors: "Lankun Han, Zhenyuan Zeng, Min Long, Menghan Song, <b>Chengkang Zhou</b>, Bo Liu, Maiko Kofu, Kenji Nakajima, Paul Steffens, Arno Hiess, Zi Yang Meng, Yixi Su, Shiliang Li",
@@ -170,19 +184,6 @@ const publications = [
     isNew: true,
     isPreprint: true,
     isSelected: true
-  },
-  {
-    title: "Spectroscopic evidences for the spontaneous symmetry breaking at the SO(5) deconfined critical point of J-Q3 model",
-    authors: "Shutao Liu, Yan Liu, <b>Chengkang Zhou</b>, Zhe Wang, Jie Lou, Changle Liu, Zheng Yan, Yan Chen",
-    venue: '<a href="https://arxiv.org/abs/2512.11329" target="_blank" rel="noopener">arXiv:2512.11329 (2025)</a>',
-    links: [
-      { text: "Preprint", url: "paper/2512.11329v1.pdf" }
-    ],
-    abstract: 'Recent numerical and theoretical studies on the two-dimensional J-Q3 model suggest that the deconfined quantum critical point is actually a \\(\\mathrm{SO}(5)\\)-symmetry-enhanced first-order phase transition that is spontaneously broken to \\(\\mathrm{O}(4)\\). However, this conclusion has mainly relied on finite-size scaling of the entanglement entropy, lacking direct evidence from physical observables. Here, we investigate the dynamical spectra of spin and bond operators at the deconfined critical point of the J-Q3 model using large-scale quantum Monte Carlo simulations, and contrast them with the well-established \\(\\mathrm{O}(3)\\) Wilson-Fisher criticality in the J1-J2 Heisenberg model. Although both models exhibit two gapless magnon modes in the Neel phase, their critical behaviors diverge strikingly. At the J1-J2 critical point, the Higgs mode becomes gapless, yielding three gapless modes that reflect the full restoration of \\(\\mathrm{O}(3)\\) symmetry. In the J-Q3 model, we instead observe four gapless transverse modes at either side of the transition. This spectral feature, together with the entanglement entropy results, provides direct evidence for the weakly first-order scenario that the deconfined quantum critical point exhibits an emergent \\(\\mathrm{SO}(5)\\) symmetry that spontaneously breaks to \\(\\mathrm{O}(4)\\).',
-    // citation: '',
-    isNew: false,
-    isPreprint: true,
-    isSelected: false
   }
 ];
 
