@@ -39,7 +39,6 @@ const publications = [
     isPreprint: false,
     isSelected: true
   },
-  ,
   {
     title: "Spectroscopic evidences for the spontaneous symmetry breaking at the SO(5) deconfined critical point of J-Q3 model",
     authors: "Shutao Liu, Yan Liu, <b>Chengkang Zhou</b>, Zhe Wang, Jie Lou, Changle Liu, Zheng Yan, Yan Chen",
@@ -56,7 +55,7 @@ const publications = [
   {
     title: "Spin excitations arising from anisotropic Dirac spinons in \\\(\\mathrm{YCu}_3(\\mathrm{OD})_6\\mathrm{Br}_2[\\mathrm{Br}_{0.33}(\\mathrm{OD})_{0.67}]\\\)",
     authors: "Lankun Han, Zhenyuan Zeng, Min Long, Menghan Song, <b>Chengkang Zhou</b>, Bo Liu, Maiko Kofu, Kenji Nakajima, Paul Steffens, Arno Hiess, Zi Yang Meng, Yixi Su, Shiliang Li",
-    venue: '<a href="https://doi.org/10.1103/PhysRevB.112.045114" target="_blank" rel="noopener">Phys. Rev. B 112, 045114 (2025)</a>',
+    venue: '<a href="https://doi.org/10.1103/qypv-n4yg" target="_blank" rel="noopener">Phys. Rev. B 112, 045114 (2025)</a>',
     links: [
       { text: "Paper", url: "paper/PhysRevB 112, 045114.pdf" }
     ],
@@ -192,12 +191,6 @@ const getPreprints = () => publications.filter(pub => pub.isPreprint);
 const getSelectedPreprints = () => publications.filter(pub => pub.isPreprint && pub.isSelected);
 const getPublications = () => publications.filter(pub => !pub.isPreprint);
 const getSelectedPublications = () => publications.filter(pub => !pub.isPreprint && pub.isSelected);
-const getAllPublications = () => publications.filter(pub => !pub.isPreprint);
-
-// Legacy variables for backward compatibility
-const preprints = getSelectedPreprints();
-const selectedPublications = getSelectedPublications();
-const fullPublications = getAllPublications();
 
 const projects = [
   {

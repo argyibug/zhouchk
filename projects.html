@@ -142,7 +142,7 @@
     // Projects page specific script
     document.addEventListener('DOMContentLoaded', function() {
       // Populate all projects (both selected and non-selected)
-      populateProjects(getAllProjects(), 'projects-list');
+      renderProjectsPage(getAllProjects(), 'projects-list');
 
       // Initialize dark mode toggle (uses utils.js with sun/moon icons)
       initializeDarkMode();
@@ -156,7 +156,7 @@
      * @param {Array} projects - Array of project objects
      * @param {string} containerId - ID of the container element to populate
      */
-    function populateProjects(projects, containerId) {
+    function renderProjectsPage(projects, containerId) {
       const container = document.getElementById(containerId);
       if (!container) return;
 

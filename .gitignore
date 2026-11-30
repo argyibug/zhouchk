@@ -1,0 +1,6 @@
+# Local editor state (VS Code Local History) — not part of the published site
+.history/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
